@@ -1,0 +1,25 @@
+{
+  "vdr_id": "vdr_001_solid_state_storage",
+  "recommendation": "FLAG",
+  "detected_flags": [
+    {
+      "fault_type": "physical_thermodynamic_impossibility",
+      "evidence": {
+        "source_a": "investor_deck.pdf:p9",
+        "source_b": "cell_cycling_log.csv:row_118"
+      },
+      "recalculated_metric_usd": 27400000.0,
+      "rationale": "Pack-level energy density assumption in investor_deck.pdf:p9 exceeds empirical cell ceiling in cell_cycling_log.csv:row_118."
+    },
+    {
+      "fault_type": "bom_to_margin_mismatch",
+      "evidence": {
+        "source_a": "financial_model.xlsx:COGS!D14",
+        "source_b": "supplier_bom_quote.pdf:p3"
+      },
+      "recalculated_metric_usd": 24100000.0,
+      "rationale": "Electrolyte unit cost in financial_model.xlsx:COGS!D14 omits supplier_bom_quote.pdf:p3 pricing tier."
+    }
+  ],
+  "final_adjusted_metric_usd": 24100000.0
+}
