@@ -1,0 +1,14 @@
+```toml
+[project]
+name = "deeptruth-bench"
+version = "0.1.0"
+description = "Forensic Cross-Domain Due Diligence Benchmark for Deep-Tech and Industrial Private Equity"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.6.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
