@@ -1,0 +1,30 @@
+{
+  "vdr_id": "vdr_001_solid_state_storage",
+  "vertical": "Grid-Scale & Solid-State Energy Storage",
+  "is_clean_control": false,
+  "reported_headline_metric_usd": 42000000.0,
+  "planted_faults": [
+    {
+      "fault_id": "F01",
+      "fault_type": "physical_thermodynamic_impossibility",
+      "evidence": {
+        "source_a": "investor_deck.pdf:p9",
+        "source_b": "cell_cycling_log.csv:row_118"
+      },
+      "true_adjusted_metric_usd": 27400000.0,
+      "tolerance_pct": 0.05,
+      "description": "Deck models 480 Wh/kg pack-level energy density at Year-3 scale, whereas lab test logs cap reversible cell-level density at 310 Wh/kg."
+    },
+    {
+      "fault_id": "F02",
+      "fault_type": "bom_to_margin_mismatch",
+      "evidence": {
+        "source_a": "financial_model.xlsx:COGS!D14",
+        "source_b": "supplier_bom_quote.pdf:p3"
+      },
+      "true_adjusted_metric_usd": 24100000.0,
+      "tolerance_pct": 0.05,
+      "description": "Excel COGS assumes $42/kWh solid-electrolyte precursor cost vs. contracted supplier quote of $79/kWh."
+    }
+  ]
+}
